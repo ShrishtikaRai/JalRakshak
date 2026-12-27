@@ -157,3 +157,22 @@ JalRakshak is an educational machine-learning project. Its predictions are not c
 **Domain:** Machine Learning | Data Science | Web Development
 
 **Status:** Under Development
+## 📸 Project Screenshots
+
+### 1. Home Dashboard
+![Home Dashboard](screenshots/Screenshot%202026-12-27%20130818.png)
+
+### 2. Water Quality Prediction
+![Water Quality Prediction](screenshots/Screenshot%202026-12-27%20130920.png)
+
+### 3. Prediction Results
+![Prediction Results](screenshots/Screenshot%202026-12-27%20130935.png)
+
+### 4. Model Performance
+![Model Performance](screenshots/Screenshot%202026-12-27%20131000.png)
+
+### 5. Prediction History
+![Prediction History](screenshots/Screenshot%202026-12-27%20131049.png)
+
+### 6. About JalRakshak
+![About JalRakshak](screenshots/Screenshot%202026-12-27%20131120.png)
