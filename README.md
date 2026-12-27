@@ -1,5 +1,7 @@
 # 💧 JalRakshak – Smart Water Quality Monitoring and Prediction System
 
+🚀 **Live Demo:** https://jalrakshak-shrishtika.streamlit.app/
+
 ## 📌 Project Overview
 
 JalRakshak is a Machine Learning-based web application designed to predict water potability using nine water-quality parameters.
